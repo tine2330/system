@@ -1,0 +1,1 @@
+<?php session_start(); echo "Welcome Staff " . $_SESSION['full_name'] . "! This is the Monitoring Dashboard."; ?>

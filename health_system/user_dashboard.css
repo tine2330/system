@@ -1,0 +1,167 @@
+/* General Reset */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Navbar Styling */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #fff;
+    padding: 10px 5%;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand img {
+    height: 45px;
+    width: auto;
+}
+
+.brand h2 {
+    font-size: 1.2rem;
+    margin: 0;
+    color: #dc3545; /* Asian College Red */
+}
+
+.nav-user .logout-link {
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    color: #666;
+    transition: 0.3s;
+}
+
+.nav-user .logout-link:hover {
+    color: #dc3545;
+}
+
+/* Dashboard Wrapper */
+.dashboard-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    max-width: 600px;
+    width: 100%;
+}
+
+/* Hero Emergency Card */
+.hero-emergency {
+    background: #fff;
+    padding: 40px 30px;
+    border-radius: 24px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+    border: 1px solid #eee;
+}
+
+.icon-box {
+    font-size: 60px;
+    margin-bottom: 15px;
+    display: inline-block;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+.hero-emergency h1 {
+    font-size: 2rem;
+    color: #1a202c;
+    margin-bottom: 10px;
+    letter-spacing: -0.5px;
+}
+
+.hero-emergency p {
+    color: #718096;
+    margin-bottom: 30px;
+}
+
+/* THE BUTTON: Updated to work as a Link */
+.btn-report {
+    background-color: #dc3545;
+    color: #fff;
+    padding: 20px 50px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-decoration: none;
+    display: inline-block;
+    box-shadow: 0 8px 20px rgba(220, 53, 69, 0.3);
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-report:hover {
+    background-color: #c82333;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(220, 53, 69, 0.4);
+}
+
+.btn-report:active {
+    transform: translateY(0);
+}
+
+/* Toast Notification Styles */
+.toast {
+    display: none;
+    position: fixed;
+    top: 80px;
+    right: 20px;
+    padding: 15px 25px;
+    border-radius: 12px;
+    color: white;
+    font-weight: 600;
+    z-index: 1001;
+    animation: slideIn 0.5s ease-out;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+@keyframes slideIn {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+.toast.success { background-color: #28a745; }
+.toast.error { background-color: #dc3545; }
+.toast.info { background-color: #17a2b8; }
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+    .hero-emergency {
+        padding: 30px 20px;
+    }
+    .hero-emergency h1 {
+        font-size: 1.5rem;
+    }
+    .btn-report {
+        padding: 15px 30px;
+        font-size: 1rem;
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
